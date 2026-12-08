@@ -1,15 +1,14 @@
 {
   "mappings": [
-    "/content/we-healthcare/language-masters/en:/",
-    "/content/we-healthcare/language-masters/en/:/en/",
-    "/content/we-healthcare/configuration:/.helix/config.json",
-    "/content/we-healthcare/metadata:/metadata.json",
-    "/content/we-healthcare/redirects:/redirects.json",
-    "/content/we-healthcare/graphql:/graphql.json",
-    "/content/we-healthcare/placeholders:/placeholders.json"
+    "/content/aipsen/luma_cdp_ai/language-masters/en:/",
+    "/content/aipsen/luma_cdp_ai/language-masters/en/:/en/",
+    "/content/aipsen/luma_cdp_ai/configuration:/.helix/config.json",
+    "/content/aipsen/luma_cdp_ai/metadata:/metadata.json",
+    "/content/aipsen/luma_cdp_ai/redirects:/redirects.json",
+    "/content/aipsen/luma_cdp_ai/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/we-healthcare/",
-    "/content/dam/we-healthcare/"
+    "/content/aipsen/luma_cdp_ai/",
+    "/content/dam/aipsen/luma_cdp_ai/"
   ]
 }
